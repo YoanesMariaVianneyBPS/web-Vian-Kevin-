@@ -174,5 +174,23 @@
       "img/decks/holy-communion/p-18.webp",
       "img/decks/holy-communion/p-19.webp"
     ]
+  },
+  {
+    "slug": "god",
+    "topic": {
+      "id": "Tuhan",
+      "en": "God"
+    },
+    "title": {
+      "id": "Kebebasan dan Kejahatan: Kenapa Allah Mengizinkan Kejahatan? (Singkat)",
+      "en": "Freedom and Evil: Why Does God Permit Evil? (Short)"
+    },
+    "excerpt": {
+      "id": "Pikiran Tuhan memang tidak dapat didefinisikan dengan logika manusia. Tetapi keberadaan-Nya dapat dirasakan melalui berpikir di luar batasan manusia secara sederhana.",
+      "en": "The mind of God cannot, in fact, be defined by human logic. Yet, His existence can be sensed by thinking in a simple way beyond human limitations."
+    },
+    "pages": [
+      "img/Allah Mengizinkan Kejahatan.webp"
+    ]
   }
 ]

@@ -15,14 +15,11 @@ content:
         type: string
         required: true
       - name: topic
-        label: Topik / Topic
-        type: select
-        options:
-          values:
-            - name: holiness
-              label: Kekudusan / Holiness
-            - name: eucharist
-              label: Ekaristi / Eucharist
+        label: Topik / Topic (tulis nama yang sama persis untuk esai satu topik / use identical names for essays of one topic)
+        type: object
+        fields:
+          - { name: id, label: Indonesia (mis. Kekudusan), type: string }
+          - { name: en, label: English (e.g. Holiness), type: string }
       - name: img
         label: Gambar sampul (potret 4:5) / Cover image (4:5 portrait)
         type: image

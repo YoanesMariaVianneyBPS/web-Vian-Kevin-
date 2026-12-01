@@ -58,6 +58,42 @@
     ]
   },
   {
+    "slug": "reflection-journal",
+    "topic": {
+      "id": "Refleksi",
+      "en": "Reflection"
+    },
+    "img": "img/download (7).jpg",
+    "alt": {
+      "id": "\"Yesus dicobai Iblis.\" Kadang-kadang panggilan juga terasa demikian; godaan-godaan duniawi, keinginan nafsu semata, ego, dll.",
+      "en": "\"Jesus was tempted by the Devil.\" Sometimes a calling can feel the same way; with worldly temptations, purely carnal desires, the ego, and so on."
+    },
+    "title": {
+      "id": "R3: Discernment dan Olah Batin",
+      "en": " R3: Discernment and Inner Processing"
+    },
+    "excerpt": {
+      "id": "Discernment (Pembedaan Roh) adalah proses membedakan; antara keinginan sesaat, emosi sesaat, keinginan pribadi, keinginan Tuhan, atau lain hal. Hasil akhirnya adalah kematangan diri dalam memilih keputusan. ",
+      "en": "Discernment (the discernment of spirits) is the process of distinguishing between fleeting desires, momentary emotions, personal wishes, God’s will, or other factors. The ultimate result is personal maturity in the process of making decisions."
+    },
+    "pages": [
+      "img/R3 Discernment dan Olah Batin-1.webp",
+      "img/R3 Discernment dan Olah Batin-2.webp",
+      "img/R3 Discernment dan Olah Batin-3.webp",
+      "img/R3 Discernment dan Olah Batin-4.webp",
+      "img/R3 Discernment dan Olah Batin-5.webp",
+      "img/R3 Discernment dan Olah Batin-6.webp",
+      "img/R3 Discernment dan Olah Batin-7.webp",
+      "img/R3 Discernment dan Olah Batin-8.webp",
+      "img/R3 Discernment dan Olah Batin-9.webp",
+      "img/R3 Discernment dan Olah Batin-10.webp",
+      "img/R3 Discernment dan Olah Batin-11.webp",
+      "img/R3 Discernment dan Olah Batin-12.webp",
+      "img/R3 Discernment dan Olah Batin-13.webp",
+      "img/R3 Discernment dan Olah Batin-14.webp"
+    ]
+  },
+  {
     "slug": "imitating-the-shepherd",
     "topic": {
       "id": "Kekudusan",

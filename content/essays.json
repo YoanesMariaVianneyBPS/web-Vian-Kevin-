@@ -1,7 +1,10 @@
 [
   {
     "slug": "imitating-the-shepherd",
-    "topic": "holiness",
+    "topic": {
+      "id": "Kekudusan",
+      "en": "Holiness"
+    },
     "img": "img/e1.webp",
     "alt": {
       "id": "Lukisan potret St. Yohanes Maria Vianney, setengah badan",
@@ -39,7 +42,10 @@
   },
   {
     "slug": "holy-communion",
-    "topic": "eucharist",
+    "topic": {
+      "id": "Ekaristi",
+      "en": "Eucharist"
+    },
     "img": "img/e6.webp",
     "alt": {
       "id": "Mosaik Ekaristi Kudus (kurban) yang adalah Yesus sendiri.",

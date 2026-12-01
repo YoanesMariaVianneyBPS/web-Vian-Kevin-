@@ -20,7 +20,6 @@ const UI = {
     pageOf: (n, t) => `Halaman ${n} dari ${t}`,
     loading: "Memuat esai…", failed: "Esai belum bisa dimuat. Periksa koneksi lalu coba lagi.", retry: "Coba lagi", none: "Belum ada esai.",
     emptyA: "Belum ada esai dengan topik", showAll: "Tampilkan semua esai",
-    topics: { holiness: "Kekudusan", eucharist: "Ekaristi" },
     title: "Yoanes Vianney — Esai tentang kekudusan, Pengakuan Dosa, dan Ekaristi",
     desc: "Esai dan catatan pengajaran Yoanes Vianney tentang kekudusan, Pengakuan Dosa, dan Ekaristi."
   },
@@ -40,7 +39,6 @@ const UI = {
     pageOf: (n, t) => `Page ${n} of ${t}`,
     loading: "Loading essays…", failed: "The essays could not be loaded. Check your connection and try again.", retry: "Try again", none: "No essays yet.",
     emptyA: "No essays under", showAll: "Show all essays",
-    topics: { holiness: "Holiness", eucharist: "Eucharist" },
     title: "Yoanes Vianney — Essays on holiness, Confession and the Eucharist",
     desc: "Essays and teaching notes by Yoanes Vianney on holiness, Confession and the Eucharist."
   }
@@ -60,8 +58,14 @@ const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&
 const pad = n => String(n).padStart(2, "0");
 const href = e => "#essay-" + e.slug;
 const src = p => (p || "").replace(/^\/+/, "");
-const topicsList = () => ["all", ...new Set(ESSAYS.map(e => e.topic))];
-const topicName = k => k === "all" ? T().all : (T().topics[k] || k);
+const slugify = t => String(t || "").trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const topicKey = e => slugify(e.topic && typeof e.topic === "object" ? (e.topic.id || e.topic.en) : e.topic);
+const topicsList = () => ["all", ...new Set(ESSAYS.map(topicKey).filter(Boolean))];
+const topicName = k => {
+  if (k === "all") return T().all;
+  const e = ESSAYS.find(x => topicKey(x) === k);
+  return (e && (typeof e.topic === "object" ? pick(e.topic) : e.topic)) || k;
+};
 
 function applyStatic() {
   const ui = T();
@@ -80,7 +84,7 @@ function renderFilters() {
 }
 
 function renderList() {
-  const list = ESSAYS.map((e, i) => ({ ...e, n: i + 1 })).filter(e => activeTopic === "all" || e.topic === activeTopic);
+  const list = ESSAYS.map((e, i) => ({ ...e, n: i + 1 })).filter(e => activeTopic === "all" || topicKey(e) === activeTopic);
   const box = $("#essay-list");
   const ui = T();
   if (state === "loading") { box.innerHTML = `<p class="empty">${esc(ui.loading)}</p>`; updateArrows(); return; }
@@ -97,7 +101,7 @@ function renderList() {
          <a href="${href(e)}">
            <figure><img src="${esc(src(e.img))}" alt="${esc(pick(e.alt) || "")}" loading="lazy" width="360" height="450"></figure>
            <div class="meta">
-             <span class="eyebrow"><b>${pad(e.n)}</b> &nbsp;|&nbsp; ${esc(topicName(e.topic))}</span>
+             <span class="eyebrow"><b>${pad(e.n)}</b> &nbsp;|&nbsp; ${esc(topicName(topicKey(e)))}</span>
              <h3>${esc(pick(e.title))}</h3>
              <p class="ex">${esc(pick(e.excerpt))}</p>
              <p class="by">${esc(ui.by)}</p>
@@ -141,7 +145,7 @@ function renderArticle(slug) {
   if (i < 0) return false;
   const e = ESSAYS[i], ui = T();
   const body = (pick(e.body) || "").trim();
-  $("#a-topic").textContent = topicName(e.topic);
+  $("#a-topic").textContent = topicName(topicKey(e));
   $("#a-title").textContent = pick(e.title);
   $("#a-pull").textContent = pick(e.excerpt);
   const pages = Array.isArray(e.pages) ? e.pages : [];

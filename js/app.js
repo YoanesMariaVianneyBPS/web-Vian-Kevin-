@@ -53,7 +53,7 @@ try { const saved = localStorage.getItem("lang"); if (saved === "id" || saved ==
 let activeTopic = "all";
 
 const T = () => UI[lang];
-const pick = o => o[lang];
+const pick = o => (o && (o[lang] || o[lang === "id" ? "en" : "id"])) || "";
 const get = (obj, path) => path.split(".").reduce((o, k) => o && o[k], obj);
 const ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
 const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));

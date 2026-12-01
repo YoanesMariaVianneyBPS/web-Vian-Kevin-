@@ -1,5 +1,63 @@
 [
   {
+    "slug": "reflection-journal",
+    "topic": {
+      "id": "Refleksi",
+      "en": "Reflection"
+    },
+    "img": "img/download (5).jpg",
+    "alt": {
+      "id": "Petrus berteriak, \"Tuhan, tolonglah aku!\". Yesus segera mengulurkan tangan-Nya, memegang Petrus, lalu menegurnya: \"Hai orang yang kurang percaya, mengapa engkau bimbang?\" (Matius 14:22-33).",
+      "en": "Peter shouted, \"Lord, help me!\". Jesus immediately stretched out His hand, took hold of Peter, then rebuked him: \"You of little faith, why did you doubt?\" (Matthew 14:22-33)."
+    },
+    "title": {
+      "id": "R1: Memahami dan Menyadari Makna \"Panggilan\"",
+      "en": "R1: Understanding and Recognizing the Meaning of a \"Calling\""
+    },
+    "excerpt": {
+      "id": "Setiap manusia dipanggil oleh-Nya untuk turut serta terlibat dalam karya keselamatan Yesus Kristus. Panggilan itulah yang akan menentukan arah dan tujuan hidup seseorang, termasuk kepekaannya dalam mendengarkan kehendak-Nya.",
+      "en": "Every human being is called by Him to participate in the saving work of Jesus Christ. It is this call that will determine the direction and purpose of a person's life, including his sensitivity in listening to His will."
+    },
+    "pages": [
+      "img/R1 Memahami dan Menyadari Makna Panggilan-1.webp",
+      "img/R1 Memahami dan Menyadari Makna Panggilan-2.webp",
+      "img/R1 Memahami dan Menyadari Makna Panggilan-3.webp",
+      "img/R1 Memahami dan Menyadari Makna Panggilan-4.webp",
+      "img/R1 Memahami dan Menyadari Makna Panggilan-5.webp",
+      "img/R1 Memahami dan Menyadari Makna Panggilan-6.webp"
+    ]
+  },
+  {
+    "slug": "reflection-journal",
+    "topic": {
+      "id": "Refleksi",
+      "en": "Reflection"
+    },
+    "img": "img/Hand of Jesus Christ Wall Art_ Religious Art Catholic Home Decor (digital Download) - Etsy.jpg",
+    "alt": {
+      "id": "Yesus \"memanggil\" kita untuk menjadi perpanjangan tangan-Nya.",
+      "en": "Jesus \"calls\" us to be an extension of His hands."
+    },
+    "title": {
+      "id": "R2: Imamat dan Jatuh Cinta",
+      "en": "R2: Priesthood and Falling in Love"
+    },
+    "excerpt": {
+      "id": "Perasaan \"dipanggil\" untuk menjadi Imam dan hubungan cinta dengan lawan jenis didasari oleh satu perasaan yang sama, yaitu jatuh cinta. Bila kedua hal itu terjadi secara bersamaan, seakan-akan sedang berada di sebuah cabang jalan yang memaksa untuk memilih, jalan mana yang akan ditempuh?",
+      "en": "The sense of being \"called\" to the priesthood and the experience of romantic love for another person are both rooted in the same underlying feeling: falling in love. When these two things occur simultaneously, it is as if one has reached a fork in the road, which path should one choose to follow?"
+    },
+    "pages": [
+      "img/R2 Imamat dan Jatuh Cinta-1.webp",
+      "img/R2 Imamat dan Jatuh Cinta-2.webp",
+      "img/R2 Imamat dan Jatuh Cinta-3.webp",
+      "img/R2 Imamat dan Jatuh Cinta-4.webp",
+      "img/R2 Imamat dan Jatuh Cinta-5.webp",
+      "img/R2 Imamat dan Jatuh Cinta-6.webp",
+      "img/R2 Imamat dan Jatuh Cinta-7.webp",
+      "img/R2 Imamat dan Jatuh Cinta-8.webp"
+    ]
+  },
+  {
     "slug": "imitating-the-shepherd",
     "topic": {
       "id": "Kekudusan",
@@ -79,34 +137,6 @@
       "img/decks/holy-communion/p-17.webp",
       "img/decks/holy-communion/p-18.webp",
       "img/decks/holy-communion/p-19.webp"
-    ]
-  },
-  {
-    "slug": "reflection-journal",
-    "topic": {
-      "id": "Refleksi",
-      "en": "Reflection"
-    },
-    "img": "img/download (5).jpg",
-    "alt": {
-      "id": "Petrus berteriak, \"Tuhan, tolonglah aku!\". Yesus segera mengulurkan tangan-Nya, memegang Petrus, lalu menegurnya: \"Hai orang yang kurang percaya, mengapa engkau bimbang?\" (Matius 14:22-33).",
-      "en": "Peter shouted, \"Lord, help me!\". Jesus immediately stretched out His hand, took hold of Peter, then rebuked him: \"You of little faith, why did you doubt?\" (Matthew 14:22-33)."
-    },
-    "title": {
-      "id": "R1: Memahami dan Menyadari Makna \"Panggilan\"",
-      "en": "R1: Understanding and Recognizing the Meaning of a \"Calling\""
-    },
-    "excerpt": {
-      "id": "Setiap manusia dipanggil oleh-Nya untuk turut serta terlibat dalam karya keselamatan Yesus Kristus. Panggilan itulah yang akan menentukan arah dan tujuan hidup seseorang, termasuk kepekaannya dalam mendengarkan kehendak-Nya.",
-      "en": "Every human being is called by Him to participate in the saving work of Jesus Christ. It is this call that will determine the direction and purpose of a person's life, including his sensitivity in listening to His will."
-    },
-    "pages": [
-      "img/R1 Memahami dan Menyadari Makna Panggilan-1.webp",
-      "img/R1 Memahami dan Menyadari Makna Panggilan-2.webp",
-      "img/R1 Memahami dan Menyadari Makna Panggilan-3.webp",
-      "img/R1 Memahami dan Menyadari Makna Panggilan-4.webp",
-      "img/R1 Memahami dan Menyadari Makna Panggilan-5.webp",
-      "img/R1 Memahami dan Menyadari Makna Panggilan-6.webp"
     ]
   }
 ]

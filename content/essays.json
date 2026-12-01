@@ -193,5 +193,26 @@
     "pages": [
       "img/Allah Mengizinkan Kejahatan.webp"
     ]
+  },
+  {
+    "slug": "god-1",
+    "topic": {
+      "id": "Tuhan",
+      "en": "God"
+    },
+    "img": "img/31a8757372412d7000f6eef7eb852445.jpg",
+    "title": {
+      "id": "Tuhan Maha Baik: Kenapa Masih Ada Ketidakadilan?",
+      "en": "God Is Supremely Good: Why Does Injustice Still Exist?"
+    },
+    "excerpt": {
+      "id": "Tuhan menciptakan makhluk bebas, tetapi mereka menggunakan kebebasan itu untuk berbuat jahat, yang menyebabkan sebagian penderitaan menjadi konsekuensi yang adil. Tuhan tetap adil karena Dia membiarkan manusia menanggung akibat dari pilihan mereka sendiri.",
+      "en": "God created free beings, but they used that freedom to do evil, which makes some suffering a just consequence. God remains just because He allows humans to bear the results of their own choices."
+    },
+    "pages": [
+      "img/REV. Tuhan Maha Baik - Kenapa Masih Ada Ketidakadilan-1.webp",
+      "img/REV. Tuhan Maha Baik - Kenapa Masih Ada Ketidakadilan-2.webp",
+      "img/REV. Tuhan Maha Baik - Kenapa Masih Ada Ketidakadilan-3.webp"
+    ]
   }
 ]

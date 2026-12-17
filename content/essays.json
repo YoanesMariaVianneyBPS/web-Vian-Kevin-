@@ -94,6 +94,35 @@
     ]
   },
   {
+    "slug": "reflection-journal-4",
+    "topic": {
+      "id": "Refleksi",
+      "en": "Reflection"
+    },
+    "img": "img/JESUS_.jpg",
+    "alt": {
+      "id": "Yesus menyembuhkan orang buta",
+      "en": "Jesus heal blind man"
+    },
+    "title": {
+      "id": "Domine ut videam; Domine ut sit!",
+      "en": "Domine ut videam; Domine ut sit!"
+    },
+    "excerpt": {
+      "id": "\"Tuhan, buatlah aku melihat! ; Tuhan, biarlah itu terjadi!\"\n-St. Josemaria Escriva",
+      "en": "\"Lord, let me see! ; Lord, let it be!\"\n-St. Josemaria Escriva"
+    },
+    "pages": [
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0000.webp",
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0001.webp",
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0002.webp",
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0003.webp",
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0004.webp",
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0005.webp",
+      "img/c4629573-2d9c-4f23-81b3-a8ee4b0eb72b-0006.webp"
+    ]
+  },
+  {
     "slug": "imitating-the-shepherd",
     "topic": {
       "id": "Kekudusan",

@@ -169,10 +169,10 @@
       "id": "Ekaristi",
       "en": "Eucharist"
     },
-    "img": "img/e6.webp",
+    "img": "img/download (10).jpg",
     "alt": {
-      "id": "Mosaik Ekaristi Kudus (kurban) yang adalah Yesus sendiri.",
-      "en": "A mosaic of the Holy Eucharist (sacrifice), which is Jesus Himself."
+      "id": "Ekaristi Kudus (kurban) yang adalah Yesus sendiri.",
+      "en": "Holy Eucharist (sacrifice), which is Jesus Himself."
     },
     "title": {
       "id": "Komuni Kudus",
@@ -183,25 +183,30 @@
       "en": "Understanding Jesus who is truly present in the form of the Holy Host."
     },
     "pages": [
-      "img/decks/holy-communion/p-01.webp",
-      "img/decks/holy-communion/p-02.webp",
-      "img/decks/holy-communion/p-03.webp",
-      "img/decks/holy-communion/p-04.webp",
-      "img/decks/holy-communion/p-05.webp",
-      "img/decks/holy-communion/p-06.webp",
-      "img/decks/holy-communion/p-07.webp",
-      "img/decks/holy-communion/p-08.webp",
-      "img/decks/holy-communion/p-09.webp",
-      "img/decks/holy-communion/p-10.webp",
-      "img/decks/holy-communion/p-11.webp",
-      "img/decks/holy-communion/p-12.webp",
-      "img/decks/holy-communion/p-13.webp",
-      "img/decks/holy-communion/p-14.webp",
-      "img/decks/holy-communion/p-15.webp",
-      "img/decks/holy-communion/p-16.webp",
-      "img/decks/holy-communion/p-17.webp",
-      "img/decks/holy-communion/p-18.webp",
-      "img/decks/holy-communion/p-19.webp"
+      "img/Vian Komuni Kudus-1.webp",
+      "img/Vian Komuni Kudus-2.webp",
+      "img/Vian Komuni Kudus-3.webp",
+      "img/Vian Komuni Kudus-4.webp",
+      "img/Vian Komuni Kudus-5.webp",
+      "img/Vian Komuni Kudus-6.webp",
+      "img/Vian Komuni Kudus-7.webp",
+      "img/Vian Komuni Kudus-8.webp",
+      "img/Vian Komuni Kudus-9.webp",
+      "img/Vian Komuni Kudus-10.webp",
+      "img/Vian Komuni Kudus-11.webp",
+      "img/Vian Komuni Kudus-12.webp",
+      "img/Vian Komuni Kudus-13.webp",
+      "img/Vian Komuni Kudus-14.webp",
+      "img/Vian Komuni Kudus-15.webp",
+      "img/Vian Komuni Kudus-16.webp",
+      "img/Vian Komuni Kudus-17.webp",
+      "img/Vian Komuni Kudus-18.webp",
+      "img/Vian Komuni Kudus-19.webp",
+      "img/Vian Komuni Kudus-20.webp",
+      "img/Vian Komuni Kudus-21.webp",
+      "img/Vian Komuni Kudus-22.webp",
+      "img/Vian Komuni Kudus-23.webp",
+      "img/Vian Komuni Kudus-24.webp"
     ]
   },
   {

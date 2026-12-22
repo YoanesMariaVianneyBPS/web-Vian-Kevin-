@@ -1,5 +1,51 @@
 [
   {
+    "slug": "holy-communion",
+    "topic": {
+      "id": "Ekaristi",
+      "en": "Eucharist"
+    },
+    "img": "img/download (10).jpg",
+    "alt": {
+      "id": "Ekaristi Kudus (kurban) yang adalah Yesus sendiri.",
+      "en": "Holy Eucharist (sacrifice), which is Jesus Himself."
+    },
+    "title": {
+      "id": "Komuni Kudus",
+      "en": "Holy Communion"
+    },
+    "excerpt": {
+      "id": "Memaknai Yesus yang sungguh hadir dalam rupa Hosti Kudus.",
+      "en": "Understanding Jesus who is truly present in the form of the Holy Host."
+    },
+    "pages": [
+      "img/Vian Komuni Kudus-1.webp",
+      "img/Vian Komuni Kudus-2.webp",
+      "img/Vian Komuni Kudus-3.webp",
+      "img/Vian Komuni Kudus-4.webp",
+      "img/Vian Komuni Kudus-5.webp",
+      "img/Vian Komuni Kudus-6.webp",
+      "img/Vian Komuni Kudus-7.webp",
+      "img/Vian Komuni Kudus-8.webp",
+      "img/Vian Komuni Kudus-9.webp",
+      "img/Vian Komuni Kudus-10.webp",
+      "img/Vian Komuni Kudus-11.webp",
+      "img/Vian Komuni Kudus-12.webp",
+      "img/Vian Komuni Kudus-13.webp",
+      "img/Vian Komuni Kudus-14.webp",
+      "img/Vian Komuni Kudus-15.webp",
+      "img/Vian Komuni Kudus-16.webp",
+      "img/Vian Komuni Kudus-17.webp",
+      "img/Vian Komuni Kudus-18.webp",
+      "img/Vian Komuni Kudus-19.webp",
+      "img/Vian Komuni Kudus-20.webp",
+      "img/Vian Komuni Kudus-21.webp",
+      "img/Vian Komuni Kudus-22.webp",
+      "img/Vian Komuni Kudus-23.webp",
+      "img/Vian Komuni Kudus-24.webp"
+    ]
+  },
+  {
     "slug": "reflection-journal-1",
     "topic": {
       "id": "Refleksi",
@@ -161,52 +207,6 @@
       "img/decks/imitating-the-shepherd/p-17.webp",
       "img/decks/imitating-the-shepherd/p-18.webp",
       "img/decks/imitating-the-shepherd/p-19.webp"
-    ]
-  },
-  {
-    "slug": "holy-communion",
-    "topic": {
-      "id": "Ekaristi",
-      "en": "Eucharist"
-    },
-    "img": "img/download (10).jpg",
-    "alt": {
-      "id": "Ekaristi Kudus (kurban) yang adalah Yesus sendiri.",
-      "en": "Holy Eucharist (sacrifice), which is Jesus Himself."
-    },
-    "title": {
-      "id": "Komuni Kudus",
-      "en": "Holy Communion"
-    },
-    "excerpt": {
-      "id": "Memaknai Yesus yang sungguh hadir dalam rupa Hosti Kudus.",
-      "en": "Understanding Jesus who is truly present in the form of the Holy Host."
-    },
-    "pages": [
-      "img/Vian Komuni Kudus-1.webp",
-      "img/Vian Komuni Kudus-2.webp",
-      "img/Vian Komuni Kudus-3.webp",
-      "img/Vian Komuni Kudus-4.webp",
-      "img/Vian Komuni Kudus-5.webp",
-      "img/Vian Komuni Kudus-6.webp",
-      "img/Vian Komuni Kudus-7.webp",
-      "img/Vian Komuni Kudus-8.webp",
-      "img/Vian Komuni Kudus-9.webp",
-      "img/Vian Komuni Kudus-10.webp",
-      "img/Vian Komuni Kudus-11.webp",
-      "img/Vian Komuni Kudus-12.webp",
-      "img/Vian Komuni Kudus-13.webp",
-      "img/Vian Komuni Kudus-14.webp",
-      "img/Vian Komuni Kudus-15.webp",
-      "img/Vian Komuni Kudus-16.webp",
-      "img/Vian Komuni Kudus-17.webp",
-      "img/Vian Komuni Kudus-18.webp",
-      "img/Vian Komuni Kudus-19.webp",
-      "img/Vian Komuni Kudus-20.webp",
-      "img/Vian Komuni Kudus-21.webp",
-      "img/Vian Komuni Kudus-22.webp",
-      "img/Vian Komuni Kudus-23.webp",
-      "img/Vian Komuni Kudus-24.webp"
     ]
   },
   {
